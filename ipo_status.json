@@ -517,13 +517,29 @@
   },
   "Monomark Engineering (India) Limited": {
     "notified_open": true,
-    "notified_last_day": false
+    "notified_last_day": true
   },
   "Swara Baby Products Limited": {
     "notified_open": true,
-    "notified_last_day": false
+    "notified_last_day": true
   },
   "Encube Ethicals Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Integris Medtech Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "TMC Transformers (India) Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Travelstack Tech Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Shree Balajee Tapes and Packaging Limited": {
     "notified_open": true,
     "notified_last_day": false
   }
