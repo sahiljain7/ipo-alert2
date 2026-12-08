@@ -562,5 +562,17 @@
   "Milestone Gears Limited": {
     "notified_open": true,
     "notified_last_day": false
+  },
+  "InCred Holdings Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Veritas Finance Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Aditya Creative Ornaments Limited": {
+    "notified_open": true,
+    "notified_last_day": false
   }
 }
