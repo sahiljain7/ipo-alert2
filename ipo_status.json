@@ -565,21 +565,29 @@
   },
   "InCred Holdings Limited": {
     "notified_open": true,
-    "notified_last_day": false
+    "notified_last_day": true
   },
   "Veritas Finance Limited": {
     "notified_open": true,
-    "notified_last_day": false
+    "notified_last_day": true
   },
   "Aditya Creative Ornaments Limited": {
     "notified_open": true,
-    "notified_last_day": false
+    "notified_last_day": true
   },
   "Social Worth Technologies Limited": {
     "notified_open": true,
     "notified_last_day": false
   },
   "Lalbaba Engineering Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Atomberg Technologies Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Oravel Stays Limited": {
     "notified_open": true,
     "notified_last_day": false
   }
