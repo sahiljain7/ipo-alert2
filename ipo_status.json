@@ -585,9 +585,17 @@
   },
   "Atomberg Technologies Limited": {
     "notified_open": true,
-    "notified_last_day": false
+    "notified_last_day": true
   },
   "Oravel Stays Limited": {
+    "notified_open": true,
+    "notified_last_day": true
+  },
+  "Alps Digital Devices Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Dasra Healthcare Limited": {
     "notified_open": true,
     "notified_last_day": false
   }
