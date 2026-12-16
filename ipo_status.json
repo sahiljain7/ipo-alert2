@@ -606,5 +606,25 @@
   "Svatantra Microfin Limited": {
     "notified_open": true,
     "notified_last_day": false
+  },
+  "APPL Containers Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Carlsberg India Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Hotel Polo Towers Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Ujin Pharma Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Harit Industries Limited": {
+    "notified_open": true,
+    "notified_last_day": false
   }
 }
