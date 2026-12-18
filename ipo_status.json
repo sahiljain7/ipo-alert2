@@ -601,11 +601,11 @@
   },
   "Sillverton Industries Limited": {
     "notified_open": true,
-    "notified_last_day": false
+    "notified_last_day": true
   },
   "Svatantra Microfin Limited": {
     "notified_open": true,
-    "notified_last_day": false
+    "notified_last_day": true
   },
   "APPL Containers Limited": {
     "notified_open": true,
@@ -624,6 +624,14 @@
     "notified_last_day": false
   },
   "Harit Industries Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Anjali Labtech Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "NDR InvIT Trust": {
     "notified_open": true,
     "notified_last_day": false
   }
