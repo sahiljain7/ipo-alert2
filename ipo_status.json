@@ -609,29 +609,33 @@
   },
   "APPL Containers Limited": {
     "notified_open": true,
-    "notified_last_day": false
+    "notified_last_day": true
   },
   "Carlsberg India Limited": {
     "notified_open": true,
-    "notified_last_day": false
+    "notified_last_day": true
   },
   "Hotel Polo Towers Limited": {
     "notified_open": true,
-    "notified_last_day": false
+    "notified_last_day": true
   },
   "Ujin Pharma Limited": {
     "notified_open": true,
-    "notified_last_day": false
+    "notified_last_day": true
   },
   "Harit Industries Limited": {
     "notified_open": true,
-    "notified_last_day": false
+    "notified_last_day": true
   },
   "Anjali Labtech Limited": {
     "notified_open": true,
     "notified_last_day": false
   },
   "NDR InvIT Trust": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Eco Fuel Systems (India) Limited": {
     "notified_open": true,
     "notified_last_day": false
   }
