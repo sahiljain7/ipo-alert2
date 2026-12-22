@@ -629,13 +629,25 @@
   },
   "Anjali Labtech Limited": {
     "notified_open": true,
-    "notified_last_day": false
+    "notified_last_day": true
   },
   "NDR InvIT Trust": {
     "notified_open": true,
-    "notified_last_day": false
+    "notified_last_day": true
   },
   "Eco Fuel Systems (India) Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Krishna Buildspace Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Sagar Defence Engineering Limited": {
+    "notified_open": true,
+    "notified_last_day": false
+  },
+  "Supreet Chemicals Limited": {
     "notified_open": true,
     "notified_last_day": false
   }
